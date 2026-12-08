@@ -1,0 +1,73 @@
+* {
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+body {
+    background-color: blanchedalmond;
+    text-align: center;
+    display: flex;
+    margin: 0;
+     /* rozciąga stronę na pełną wysokość ekranu */
+}
+
+aside {
+    width: 20%;
+}
+
+aside 
+img {
+    width: 100%;
+}
+
+main {
+    width: 80%;
+}
+
+nav {
+    text-align: left;
+    margin-left: 10%;
+}
+
+section.jeden, section.dwa, section.trzy {
+    background-color: salmon;
+    margin-left: 10%;
+    padding: 10px;
+    height: 250px;
+}
+
+section.jeden {
+    display: block;
+}
+
+section.dwa, section.trzy {
+    display: none;
+}
+
+button {
+    width: 26%;
+    color: white;
+    border: 0px;
+    font-size: 200%;
+}
+
+button:first-of-type {
+    background-color: salmon;
+}
+
+button:nth-of-type(2) {
+    background-color: crimson;
+}
+
+button:nth-of-type(3) {
+    background-color: crimson;
+}
+
+.wzory {
+    width: 70px;
+    padding: 5px;
+    border-radius: 10%;
+}
+
+footer {
+    margin-top: 500px;
+}
